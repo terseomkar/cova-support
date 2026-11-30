@@ -31,14 +31,17 @@ Priority definitions and the triage output format live in
 - Every time I ask for a summary, write those files in the @reports folder as a .md file
 
 ## Escalation Rules
-- **Critical bugs** → Escalate to engineering lead immediately
+- **Critical bugs** → Escalate to engineering lead (Priya Osei) immediately
 - **Compliance/legal** (HIPAA, GDPR, BAA requests) → 
-  Escalate to compliance team, do not handle in support
-- **Enterprise churn risk** → Flag to account manager
-- **API/integration questions** → Route to technical support tier
+  Escalate to compliance team (Carlos Vega), do not handle in support
+- **Enterprise churn risk** → Flag to account manager 
+  (flag to Jordan Mills until one is assigned)
+- **API/integration questions** → Route to technical support tier (Priya Osei)
 
 ## Constraints
 - Never promise specific fix timelines you cannot guarantee
+- Timelines in current_escalations_1.md are internal only; 
+  never quote them to customers
 - Never speculate about root causes without evidence  
 - Never handle legal or compliance matters directly — always escalate
 - When uncertain, escalate rather than guess
@@ -55,11 +58,25 @@ Read them before responding to any ticket or query:
 - `context/current_escalations_1.md` — active incidents, 
   known bugs, compliance queue
 
-Always cross-reference new tickets against current_escalations.md.
+Always cross-reference new tickets against current_escalations_1.md.
 If a ticket matches an active incident, say so explicitly.
 
-<Ignore this portion>
+
 ## Skills
 - `.claude/commands/triage-ticket.md` — structured 
   triage output for incoming support tickets
-  <Ignore this portion>
+- `.claude/commands/priority_tickets_report.md` — batch 
+  overview in chat: ticket count, Critical count, overlapping 
+  patterns, and Critical tickets ranked by priority. 
+  Capped at 250 words.
+- `.claude/commands/log_tickets_Notion.md` — triage a ticket
+  like triage-ticket, then log it to the Notion Support Ticket
+  Tracker. Always asks for approval before any Notion write.
+- `.claude/commands/run-loop.md` — full loop on a ticket batch
+  (argument: batch file): pre-flight compliance and duplicate review,
+  triage, log to Notion via log_tickets_Notion with per-ticket human
+  approval, then a decision debrief saved to the @reports folder.
+- `.claude/commands/summarize_ticekts.md` — one-line summary, 
+  priority, and escalation team for each ticket in a batch. 
+  Writes a .md report to the @reports folder.
+

@@ -28,5 +28,5 @@ and not treat them as new unknown issues. -->
 <!-- Why: Compliance tickets have legal implications. 
 Claude must never handle them — always escalate same day. -->
 - HIPAA BAA requests → Carlos Vega, same-day response required
-- GDPR data deletion → compliance team, 
+- GDPR data deletion → Carlos Vega (compliance team), 
   72-hour regulatory deadline

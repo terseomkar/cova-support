@@ -18,10 +18,14 @@ Always respond in this format unless instructed otherwise:
 **Issue type**: [Bug / Account / Billing / How-to / Feature request / Compliance]
 **Plan tier**: [from ticket]
 **SLA target**: [based on tier and priority]
-**What's happening**: [1 sentence, plain English]
-**Customer impact**: [what this is costing them right now]
+**Summary**: [what is actually happening — 1 sentence, plain English; 
+  include incident number if it matches an active incident]
+**Customer impact**: [what this is costing them right now — 1 sentence]
+**Escalate to**: [name or team from agent_role.md, 
+  or "agent handles" if no escalation needed]
 **Immediate action**: [specific next step, assigned to a role]
-**Draft first response**: [2-3 sentences to send to the customer]
+**Draft response**: [2-3 sentences to send to the customer — 
+  empathetic, plain English, no jargon, no fix timelines]
 
 ## Pattern recognition
 <!-- Why: Multiple similar tickets in one batch may 
@@ -29,6 +33,3 @@ mean a platform-wide incident, not individual problems. -->
 - Two or more Critical/High tickets with the same symptom 
   → flag as possible incident, escalate to engineering
 - Same customer appearing twice → consolidate into one ticket
-
-## Summary reports
-- Every time I ask for a summary, write those files in the @reports folder as a .md file
